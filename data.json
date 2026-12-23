@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:06:23",
-  "total": 148,
+  "updated": "2026-12-23T08:49:44",
+  "total": 147,
   "items": [
     {
       "id": "bead40505a60",
@@ -27,6 +27,38 @@
       "cat": "ai",
       "deadline": "2026-12-24",
       "url": "https://linkareer.com/activity/365130",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373212",
+      "title": "클로드 코드 뽀개기 같이 하실 분!",
+      "org": "Promf",
+      "cat": "activity",
+      "deadline": "2026-12-26",
+      "url": "https://linkareer.com/activity/373212",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373223",
+      "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+      "org": "(주)애드플래닛커뮤니케이션",
+      "cat": "ai",
+      "deadline": "2026-12-27",
+      "url": "https://linkareer.com/activity/373223",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -74,7 +106,7 @@
       "org": "(주)키스템프그룹",
       "cat": "ship_recruit",
       "deadline": "2026-12-27",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55733711&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55733711&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -93,7 +125,7 @@
       "org": "아이엔씨엔지니어링",
       "cat": "ship_recruit",
       "deadline": "2026-12-27",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693488&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693488&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -113,6 +145,38 @@
       "cat": "activity",
       "deadline": "2026-12-28",
       "url": "https://linkareer.com/activity/366552",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373213",
+      "title": "[한국정보인증] [채용전제형 인턴] 웹 서비스 개발 부문(~12/28,09:00)",
+      "org": "한국정보인증",
+      "cat": "corp",
+      "deadline": "2026-12-28",
+      "url": "https://linkareer.com/activity/373213",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373207",
+      "title": "[한국정보인증] [채용전제형 인턴] 서비스 기획 부문(~12/28,09:00)",
+      "org": "한국정보인증",
+      "cat": "corp",
+      "deadline": "2026-12-28",
+      "url": "https://linkareer.com/activity/373207",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -171,12 +235,12 @@
       }
     },
     {
-      "id": "lk_372848",
-      "title": "수도권 일본어 동아리 오니기리(おにぎり) 4기 사전 모집",
-      "org": "오니기리",
-      "cat": "activity",
+      "id": "lk_373251",
+      "title": "[팀모먼트(비나우 자회사)] 남미 B2B 영업 지원 (전환형 인턴)",
+      "org": "팀모먼트",
+      "cat": "corp",
       "deadline": "2026-12-29",
-      "url": "https://linkareer.com/activity/372848",
+      "url": "https://linkareer.com/activity/373251",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -203,6 +267,22 @@
       }
     },
     {
+      "id": "lk_373174",
+      "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
+      "org": "남서울대학교 교양대학",
+      "cat": "ai",
+      "deadline": "2026-12-31",
+      "url": "https://linkareer.com/activity/373174",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "lk_372864",
       "title": "[주캄보디아 대한민국대사관] 한-캄보디아 재수교 30주년 기념 로고 공모전",
       "org": "주캄보디아 대한민국대사관",
@@ -219,12 +299,28 @@
       }
     },
     {
-      "id": "lk_372771",
-      "title": "2027 상주곶감축제 상주곶감 디저트 다식 경연대회",
-      "org": "상주시곶감축제추진위원회",
+      "id": "lk_373215",
+      "title": "서비스 기획·개발·디자인 모집",
+      "org": "이지로딩 서비스 개발 동아리",
       "cat": "activity",
       "deadline": "2026-12-31",
-      "url": "https://linkareer.com/activity/372771",
+      "url": "https://linkareer.com/activity/373215",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373154",
+      "title": "발음·딕션 연습 동아리 《간장 공장》3기 모집",
+      "org": "간장 공장",
+      "cat": "activity",
+      "deadline": "2026-12-31",
+      "url": "https://linkareer.com/activity/373154",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -299,6 +395,22 @@
       }
     },
     {
+      "id": "lk_373150",
+      "title": "[뽀득] CS 단기 사무 보조 아르바이트 모집",
+      "org": "뽀득",
+      "cat": "corp",
+      "deadline": "2026-12-31",
+      "url": "https://linkareer.com/activity/373150",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "99d397d721d4",
       "title": "2026 뉴뉴스 프리랜서 기자 모집",
       "org": "뉴뉴스신문사",
@@ -347,76 +459,12 @@
       }
     },
     {
-      "id": "lk_373128",
-      "title": "[SK쉴더스] 27-1차 신입 BluePatrol 출동 보안직 공채",
-      "org": "SK쉴더스",
-      "cat": "corp",
-      "deadline": "2027-01-03",
-      "url": "https://linkareer.com/activity/373128",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373107",
-      "title": "[바이오노트] [계약직/경력무관] QA1팀 인재채용_12월",
-      "org": "바이오노트",
-      "cat": "corp",
-      "deadline": "2027-01-03",
-      "url": "https://linkareer.com/activity/373107",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373099",
-      "title": "[포컴퍼니] [Abib/NAMING.] 유럽 B2B 영업 담당자(채용연계형 인턴)",
-      "org": "포컴퍼니",
-      "cat": "corp",
-      "deadline": "2027-01-03",
-      "url": "https://linkareer.com/activity/373099",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
       "id": "lk_371695",
       "title": "[GC녹십자] 2027년 상반기 채용전제형 인턴 및 1Q 경력직 대규모 채용(~1/3)",
       "org": "GC녹십자",
       "cat": "corp",
       "deadline": "2027-01-03",
       "url": "https://linkareer.com/activity/371695",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373096",
-      "title": "[경기신용보증재단] 청년인턴(체험형) 채용공고",
-      "org": "경기신용보증재단",
-      "cat": "corp",
-      "deadline": "2027-01-07",
-      "url": "https://linkareer.com/activity/373096",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -443,31 +491,18 @@
       }
     },
     {
-      "id": "lk_372797",
-      "title": "[예술경영지원센터] 2027 지역전시 유통지원 <유형1 전시콘텐츠-공간매칭 지원> 전시콘텐츠 모집",
-      "org": "예술경영지원센터",
-      "cat": "media",
+      "id": "23a67be95a79",
+      "title": "2027 에몬스 장학생 [19기]",
+      "org": "에몬스가구",
+      "cat": "scholar",
       "deadline": "2027-01-08",
-      "url": "https://linkareer.com/activity/372797",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_372946",
-      "title": "대학생 연합 매거진 K-Side에서 2기 크루원을 모집합니다",
-      "org": "K-Side",
-      "cat": "activity",
-      "deadline": "2027-01-08",
-      "url": "https://linkareer.com/activity/372946",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031810001&str_no=202611200039",
+      "src": "공모전코리아",
+      "desc": "대학생",
+      "tags": [
+        "장학금",
+        "공모전코리아"
+      ],
       "eligibility": {
         "grade": "",
         "gpa": "",
@@ -526,12 +561,12 @@
       }
     },
     {
-      "id": "lk_372857",
-      "title": "[한국증권금융 꿈나눔재단] 희망 Dream Next 2027 음악영재 선발 오디션 (SEED 2기 장학생 모집)",
-      "org": "한국증권금융 꿈나눔재단",
-      "cat": "scholar_corp",
+      "id": "lk_373195",
+      "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
+      "org": "플레디스엔터테인먼트 / 데프실용음악학원",
+      "cat": "activity",
       "deadline": "2027-01-14",
-      "url": "https://linkareer.com/activity/372857",
+      "url": "https://linkareer.com/activity/373195",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -542,12 +577,12 @@
       }
     },
     {
-      "id": "lk_372700",
-      "title": "제1회 포천백운계곡 동장군축제 전국어린이 그림대회 공모전",
-      "org": "희망싹협동조합",
-      "cat": "activity",
-      "deadline": "2027-01-15",
-      "url": "https://linkareer.com/activity/372700",
+      "id": "lk_372857",
+      "title": "[한국증권금융 꿈나눔재단] 희망 Dream Next 2027 음악영재 선발 오디션 (SEED 2기 장학생 모집)",
+      "org": "한국증권금융 꿈나눔재단",
+      "cat": "scholar_corp",
+      "deadline": "2027-01-14",
+      "url": "https://linkareer.com/activity/372857",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -590,6 +625,22 @@
       }
     },
     {
+      "id": "lk_373206",
+      "title": "[한국교원대학교 교육박물관] 2026 특별기획전 연계 공모전 '나의 교실 이야기'",
+      "org": "한국교원대학교 교육박물관",
+      "cat": "activity",
+      "deadline": "2027-01-17",
+      "url": "https://linkareer.com/activity/373206",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "d4aca2d43b2f",
       "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
       "org": "무신사스튜디오",
@@ -608,12 +659,12 @@
       }
     },
     {
-      "id": "lk_372710",
-      "title": "탄소공(Zero)감(減) 비법 공모",
-      "org": "서울특별시 도봉구",
+      "id": "lk_373198",
+      "title": "「경기도의회와 나」 도민 수기 공모전",
+      "org": "경기도의회",
       "cat": "activity",
-      "deadline": "2027-01-18",
-      "url": "https://linkareer.com/activity/372710",
+      "deadline": "2027-01-20",
+      "url": "https://linkareer.com/activity/373198",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -661,7 +712,7 @@
       "org": "주식회사 오셔나즈",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55784227&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=d71a2471-180c-46ec-adbe-4671b961a9fa",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55784227&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=ee350587-f110-4882-a718-3255e70bf545",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -680,7 +731,7 @@
       "org": "한국설계기술주식회사",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555293&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=d71a2471-180c-46ec-adbe-4671b961a9fa",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555293&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=ee350587-f110-4882-a718-3255e70bf545",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -699,7 +750,7 @@
       "org": "주식회사 인프라",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55535358&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=d71a2471-180c-46ec-adbe-4671b961a9fa",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55535358&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=ee350587-f110-4882-a718-3255e70bf545",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -718,7 +769,7 @@
       "org": "(주)밸류에이치알",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892397&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892397&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -737,7 +788,7 @@
       "org": "(주)밸류에이치알",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881304&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881304&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -756,7 +807,7 @@
       "org": "(주)밸류에이치알",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55768738&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55768738&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -775,7 +826,7 @@
       "org": "한화오션에코텍(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55896640&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55896640&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -794,7 +845,7 @@
       "org": "(주)밸류에이치알",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755319&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55755319&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -813,7 +864,7 @@
       "org": "(주)한화에스테이트서비스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902910&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902910&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -832,7 +883,7 @@
       "org": "더플래닛세이프티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55884464&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55884464&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -851,7 +902,7 @@
       "org": "(주)한성엠에스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55680640&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55680640&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -870,7 +921,7 @@
       "org": "(주)한성엠에스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657146&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657146&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -889,7 +940,7 @@
       "org": "(주)한성엠에스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55747611&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55747611&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -908,7 +959,7 @@
       "org": "(주)한성엠에스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55806476&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55806476&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -927,7 +978,7 @@
       "org": "(주)밸류에이치알",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716832&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55716832&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -946,7 +997,7 @@
       "org": "(주)세한이엔씨",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915480&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915480&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -965,7 +1016,7 @@
       "org": "한화오션(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55580015&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55580015&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -984,7 +1035,7 @@
       "org": "한선싱가폴한국연락사무소",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715840&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55715840&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1003,7 +1054,7 @@
       "org": "비즈피어(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55660130&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55660130&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1022,7 +1073,7 @@
       "org": "마린웍스(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55507453&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55507453&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1041,26 +1092,7 @@
       "org": "한화오션(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689171&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
-      "src": "사람인",
-      "desc": "",
-      "tags": [
-        "채용",
-        "인턴"
-      ],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "5b8f271b5092",
-      "title": "[한화H&R] 한화오션(거제미화) 행정사원 구인",
-      "org": "한화호텔앤드리조트(주)",
-      "cat": "ship_recruit",
-      "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783825&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7acbd300-dcce-4194-8577-4e2a1621a425",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689171&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c12a131a-efc9-4583-ad34-e6401255353c",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1079,7 +1111,7 @@
       "org": "(주)커리어텍",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692238&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55692238&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1098,7 +1130,7 @@
       "org": "(주)커리어텍",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775017&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775017&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1117,7 +1149,7 @@
       "org": "(주)준아기업",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55703711&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55703711&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1136,7 +1168,7 @@
       "org": "(주)기온테크",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868631&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868631&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1155,7 +1187,7 @@
       "org": "(주)제이엠지텍",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55858232&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55858232&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1174,7 +1206,7 @@
       "org": "(주)에이치엠티메가라인",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55888419&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55888419&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1193,7 +1225,7 @@
       "org": "(주)제이엠지텍",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55520821&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55520821&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1212,7 +1244,7 @@
       "org": "에스티케이엔지니어링(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767814&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767814&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1231,7 +1263,7 @@
       "org": "(주)천우테크 삼성사업장",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892972&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892972&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1250,7 +1282,7 @@
       "org": "통일보일러(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55671117&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55671117&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1269,7 +1301,7 @@
       "org": "존슨콘트롤즈인터내셔널코리아(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55903101&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55903101&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1288,7 +1320,7 @@
       "org": "(주)아이텍기술",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55805139&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=93189086-6b66-482a-bf0d-1a54b4dc44d9",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55805139&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5df4971b-7e7f-4bb5-b3df-c87f581f9a06",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1307,7 +1339,7 @@
       "org": "유니링크",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55396720&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=ab25ad93-f40f-430e-a593-159339ed7393",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55396720&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=1c680c28-1a05-492a-9e16-ccd84c62e286",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1326,7 +1358,7 @@
       "org": "엠엔에스아이(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55434888&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=ab25ad93-f40f-430e-a593-159339ed7393",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55434888&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=1c680c28-1a05-492a-9e16-ccd84c62e286",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1345,7 +1377,7 @@
       "org": "한국설계기술주식회사",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555181&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=ab25ad93-f40f-430e-a593-159339ed7393",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555181&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=1c680c28-1a05-492a-9e16-ccd84c62e286",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1364,7 +1396,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55691671&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55691671&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1383,7 +1415,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905679&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905679&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1402,7 +1434,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668220&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668220&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1421,7 +1453,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209249&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209249&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1440,7 +1472,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55412286&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55412286&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1459,7 +1491,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209299&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209299&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1478,7 +1510,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209396&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209396&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1497,7 +1529,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55658064&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55658064&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1516,7 +1548,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667681&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667681&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1535,7 +1567,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209350&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209350&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1554,7 +1586,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817757&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817757&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1573,7 +1605,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209431&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209431&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1592,7 +1624,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209499&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209499&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1611,7 +1643,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668493&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668493&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1630,7 +1662,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209559&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209559&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1649,7 +1681,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667478&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667478&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1668,7 +1700,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668457&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668457&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1687,7 +1719,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_global",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668387&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668387&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1706,7 +1738,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209619&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209619&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1725,7 +1757,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807649&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807649&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1744,7 +1776,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668274&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668274&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1763,7 +1795,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668302&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668302&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1782,7 +1814,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718437&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718437&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1801,7 +1833,7 @@
       "org": "두산에너빌리티(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55545569&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55545569&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1820,7 +1852,7 @@
       "org": "(주)사람인에이치에스",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55896828&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55896828&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1839,7 +1871,7 @@
       "org": "(주)선인프라",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55393853&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55393853&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1858,7 +1890,7 @@
       "org": "잡코리아파트너스 유한회사",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55816187&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55816187&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1877,7 +1909,7 @@
       "org": "잡코리아파트너스 유한회사",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55831734&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55831734&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -1896,26 +1928,7 @@
       "org": "디케이피플(주)",
       "cat": "ship_recruit",
       "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55913418&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
-      "src": "사람인",
-      "desc": "",
-      "tags": [
-        "채용",
-        "인턴"
-      ],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "4ae173d96937",
-      "title": "26년도 정규직 신입사원 추가 채용(사업관리 및 현장관리) / 2명",
-      "org": "(주)한중플랜트",
-      "cat": "ship_recruit",
-      "deadline": "2027-01-22",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55869344&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=168a15f8-0888-485c-9c85-bac1e2a0e670",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55913418&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=4633621f-6d99-4149-aecf-1d6d8fcd8a52",
       "src": "사람인",
       "desc": "",
       "tags": [
@@ -2002,22 +2015,6 @@
       "cat": "media",
       "deadline": "2027-01-31",
       "url": "https://linkareer.com/activity/372865",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_372701",
-      "title": "시민의회 활성화 프로젝트 공모전",
-      "org": "시민의회전국포럼",
-      "cat": "activity",
-      "deadline": "2027-01-31",
-      "url": "https://linkareer.com/activity/372701",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2140,22 +2137,6 @@
       }
     },
     {
-      "id": "lk_372800",
-      "title": "[황금가지] 제10회 ZA 문학 공모전",
-      "org": "황금가지",
-      "cat": "activity",
-      "deadline": "2027-02-28",
-      "url": "https://linkareer.com/activity/372800",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
       "id": "2b9fe801a106",
       "title": "2027 레드버튼 보드게임 공모전",
       "org": "(주)레드버튼",
@@ -2225,12 +2206,12 @@
       }
     },
     {
-      "id": "lk_372961",
-      "title": "서울살이의 재미는 이제부터 시작! | 상경러들의 쉼터 [상경클럽]",
-      "org": "상경클럽",
+      "id": "lk_373170",
+      "title": "책 읽고 난리도 아니야",
+      "org": "책 읽고 난리도 아니야",
       "cat": "activity",
-      "deadline": "2027-03-21",
-      "url": "https://linkareer.com/activity/372961",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373170",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2241,12 +2222,12 @@
       }
     },
     {
-      "id": "lk_372855",
-      "title": "데이터분석 연합 학술동아리 INSIGHT(인사이트) 신입 부원 모집",
-      "org": "insight",
+      "id": "lk_373162",
+      "title": "필사적인 사람들 | 인천 필사 모임 (12주 시즌) 멤버 모집",
+      "org": "필사적인 사람들",
       "cat": "activity",
-      "deadline": "2027-03-21",
-      "url": "https://linkareer.com/activity/372855",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373162",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2257,12 +2238,12 @@
       }
     },
     {
-      "id": "lk_372913",
-      "title": "[딴짓연구소] 취미도 자기계발도 같이 해볼 사람?",
-      "org": "딴짓연구소",
+      "id": "lk_373152",
+      "title": "꾸준이들",
+      "org": "꾸준이들",
       "cat": "activity",
-      "deadline": "2027-03-22",
-      "url": "https://linkareer.com/activity/372913",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373152",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2273,28 +2254,12 @@
       }
     },
     {
-      "id": "lk_372853",
-      "title": "3주 완성 [ 면접·자기소개 ] 스피치 레슨",
-      "org": "스피치 레슨",
+      "id": "lk_373142",
+      "title": "겨울엔 뭐 입지?! MOOD US 4기 동아리원 모집",
+      "org": "무드어스",
       "cat": "activity",
-      "deadline": "2027-03-22",
-      "url": "https://linkareer.com/activity/372853",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_372847",
-      "title": "일본어 동아리 당고당 4기 모집",
-      "org": "당고당",
-      "cat": "activity",
-      "deadline": "2027-03-22",
-      "url": "https://linkareer.com/activity/372847",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373142",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2353,12 +2318,12 @@
       }
     },
     {
-      "id": "lk_373164",
-      "title": "[동아오츠카] 마케팅전략실 비서 채용 (인턴)",
-      "org": "동아오츠카",
+      "id": "lk_373231",
+      "title": "[마케팅] 스페인 인플루언서 마케팅(PR) 채용연계형 인턴사원 모집",
+      "org": "주식회사 에이피알",
       "cat": "corp",
       "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373164",
+      "url": "https://linkareer.com/activity/373231",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2369,12 +2334,156 @@
       }
     },
     {
-      "id": "lk_373150",
-      "title": "[뽀득] CS 단기 사무 보조 아르바이트 모집",
-      "org": "뽀득",
+      "id": "lk_373230",
+      "title": "[마케팅] 유럽 아마존 MD 채용연계형 인턴사원 모집 (스페인/프랑스/이탈리아)",
+      "org": "주식회사 에이피알",
       "cat": "corp",
       "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373150",
+      "url": "https://linkareer.com/activity/373230",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373209",
+      "title": "Growth Manager (3개월 전환형 인턴)",
+      "org": "번개장터 주식회사",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373209",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373201",
+      "title": "[미국인턴/뉴저지] 태웅로직스 미주법인 물류 운영지원 인턴 채용",
+      "org": "TGL USA Inc. (태웅로직스)",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373201",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373196",
+      "title": "[무신사] Commerce PM Assistant (아르바이트)",
+      "org": "주식회사 무신사",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373196",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373191",
+      "title": "[미국인턴/캘리포니아] LAFT 가디나 물류 운영 인턴 채용 (점심 제공)",
+      "org": "LAFT, Inc.",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373191",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373185",
+      "title": "[톤28] 규제 검토·기술 문서 및 시장조사 인턴 (RA/연구 기획)",
+      "org": "톤28",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373185",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373183",
+      "title": "[미국인턴/조지아] KCC Transport Systems 애틀랜타 물류 사무·고객서비스 지원 인턴 채용",
+      "org": "KCC Transport Systems, Inc.",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373183",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373182",
+      "title": "[미국인턴/캘리포니아] Promesa USA 로스앤젤레스 수입 생산관리·패션디자인 인턴 채용",
+      "org": "Promesa USA",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373182",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373172",
+      "title": "[톤28] 제형 연구·실험 지원 인턴 (R&D)",
+      "org": "톤28",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373172",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373164",
+      "title": "[동아오츠카] 마케팅전략실 비서 채용 (인턴)",
+      "org": "동아오츠카",
+      "cat": "corp",
+      "deadline": "2027-03-23",
+      "url": "https://linkareer.com/activity/373164",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2401,156 +2510,12 @@
       }
     },
     {
-      "id": "lk_373117",
-      "title": "스튜디오 톰보이 상품기획팀 사무보조 인턴 채용",
-      "org": "(주)삼구아이앤씨",
+      "id": "lk_373133",
+      "title": "[미국인턴/캘리포니아] Jodifl 로스앤젤레스 의류 생산관리 인턴 채용",
+      "org": "Jodifl",
       "cat": "corp",
       "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373117",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373114",
-      "title": "[교육코칭그룹 빅링커] 교육 컨설턴트 인턴 채용",
-      "org": "빅링커",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373114",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373112",
-      "title": "[아이아이컴바인드] [IICOMBINED] Creative AI Technologist",
-      "org": "아이아이컴바인드",
-      "cat": "ai",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373112",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373106",
-      "title": "[ohora] 일본 Contents PD(신입·인턴)",
-      "org": "주식회사 글루가",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373106",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373102",
-      "title": "[미국] 뉴저지 치과 장비 및 임플란트 제작/유통전문 기업 마케팅팀 모집",
-      "org": "R2GATE America, Inc",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373102",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373098",
-      "title": "[화이트큐브] [챌린저스] 일본 사업운영 인턴 (2개월)",
-      "org": "화이트큐브",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373098",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373095",
-      "title": "[미국] 철강 가공 및 물류 전문 기업 물류 / 회계모집",
-      "org": "International Steel Service Corporation",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373095",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373092",
-      "title": "Brand Marketer 인턴",
-      "org": "뤼튼테크놀로지스",
-      "cat": "corp",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373092",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373087",
-      "title": "[미국인턴/캘리포니아] Hansol Logistics 캘리포니아 법인 Logistics Operations 부문 채용",
-      "org": "Hansol Global Logistics",
-      "cat": "global",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373087",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373085",
-      "title": "[미국인턴/인디애나][숙소제공] Hansol Logistics 인디애나법인 Logistics Operations 부문 채용",
-      "org": "Hansol Global Logistics",
-      "cat": "global",
-      "deadline": "2027-03-23",
-      "url": "https://linkareer.com/activity/373085",
+      "url": "https://linkareer.com/activity/373133",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -2583,6 +2548,22 @@
       "cat": "activity",
       "deadline": "2027-04-01",
       "url": "https://linkareer.com/activity/373002",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_373173",
+      "title": "[길벗어린이] 제3회 길벗어린이 민들레그림책상 공모전",
+      "org": "길벗어린이",
+      "cat": "activity",
+      "deadline": "2027-05-31",
+      "url": "https://linkareer.com/activity/373173",
       "src": "링커리어",
       "desc": "",
       "tags": [],
