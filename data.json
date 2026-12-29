@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-28T09:56:34",
-  "total": 79,
+  "updated": "2026-12-29T07:13:00",
+  "total": 153,
   "items": [
-    {
-      "id": "lk_373670",
-      "title": "미우새 2기 공모전",
-      "org": "theloginlab | 로그인 연구소",
-      "cat": "activity",
-      "deadline": "2026-12-28",
-      "url": "https://linkareer.com/activity/373670",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
     {
       "id": "lk_372274",
       "title": "[행정안전부] 체험형 인턴(행정,홍보 등) 채용",
@@ -67,12 +51,12 @@
       }
     },
     {
-      "id": "lk_373896",
-      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-      "org": "국립경국대학교",
+      "id": "lk_374092",
+      "title": "AI로 여는 새로운 건축의 상상",
+      "org": "한국여성건축가협회",
       "cat": "ai",
       "deadline": "2026-12-31",
-      "url": "https://linkareer.com/activity/373896",
+      "url": "https://linkareer.com/activity/374092",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -89,22 +73,6 @@
       "cat": "ai",
       "deadline": "2026-12-31",
       "url": "https://linkareer.com/activity/370102",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373905",
-      "title": "[딜로이트 안진회계법인] 세무자문부문 JSG 인턴직",
-      "org": "Deloitte 안진회계법인",
-      "cat": "corp",
-      "deadline": "2026-12-31",
-      "url": "https://linkareer.com/activity/373905",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -163,12 +131,12 @@
       }
     },
     {
-      "id": "lk_373833",
-      "title": "[피에스케이] 12월 PEE 채용 전환형 인턴 모집",
-      "org": "피에스케이",
-      "cat": "corp",
-      "deadline": "2027-01-03",
-      "url": "https://linkareer.com/activity/373833",
+      "id": "lk_374256",
+      "title": "2026 철인3종 대회 후기 공모전",
+      "org": "대한철인3종협회",
+      "cat": "activity",
+      "deadline": "2027-01-04",
+      "url": "https://linkareer.com/activity/374256",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -195,28 +163,12 @@
       }
     },
     {
-      "id": "lk_373827",
-      "title": "[하루7H근무/중식제공/본사] 신세계인터내셔날 럭셔리/아이웨어(입점패션) AMD 채용",
+      "id": "lk_374213",
+      "title": "[하루7H근무/중식제공/남산] 신세계인터내셔날 딥티크 이커머스 AMD 채용",
       "org": "주식회사유니에스",
       "cat": "corp",
       "deadline": "2027-01-04",
-      "url": "https://linkareer.com/activity/373827",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373824",
-      "title": "[하루7H근무/중식제공/본사] 신세계인터내셔날 이커머스 패션팀 AMD 채용",
-      "org": "주식회사유니에스",
-      "cat": "corp",
-      "deadline": "2027-01-04",
-      "url": "https://linkareer.com/activity/373824",
+      "url": "https://linkareer.com/activity/374213",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -243,6 +195,38 @@
       }
     },
     {
+      "id": "lk_374144",
+      "title": "[BGF로지스] 12월 프레시센터 채용연계형 인턴 수시채용",
+      "org": "BGF로지스",
+      "cat": "corp",
+      "deadline": "2027-01-05",
+      "url": "https://linkareer.com/activity/374144",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374280",
+      "title": "[폭스바겐그룹코리아] 2027 H1 INTERNSHIP PROGRAM",
+      "org": "폭스바겐그룹코리아",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-06",
+      "url": "https://linkareer.com/activity/374280",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "lk_373299",
       "title": "[한국토지주택공사] 2027년도 체험형 청년인턴 신규채용",
       "org": "한국토지주택공사",
@@ -259,12 +243,60 @@
       }
     },
     {
-      "id": "lk_373885",
-      "title": "Trust & Safety Manager (인턴) - 로컬 잡스",
-      "org": "주식회사 당근마켓",
-      "cat": "corp",
+      "id": "lk_374129",
+      "title": "[대전청년내일재단 외] 대전 청년 I×R LAB 참가팀 모집 (팀 활동비 60만 원)",
+      "org": "지역과인재주식회사",
+      "cat": "activity",
       "deadline": "2027-01-07",
-      "url": "https://linkareer.com/activity/373885",
+      "url": "https://linkareer.com/activity/374129",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374012",
+      "title": "메테셋",
+      "org": "메태셋",
+      "cat": "activity",
+      "deadline": "2027-01-08",
+      "url": "https://linkareer.com/activity/374012",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374219",
+      "title": "[NHN waplat] 와플랫 사업기획 인턴 (체험형)",
+      "org": "NHN",
+      "cat": "corp",
+      "deadline": "2027-01-08",
+      "url": "https://linkareer.com/activity/374219",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374150",
+      "title": "글로벌 뷰티 콘텐츠 마케터 (전환형 인턴)",
+      "org": "주식회사 넥스트젠에이아이",
+      "cat": "media",
+      "deadline": "2027-01-08",
+      "url": "https://linkareer.com/activity/374150",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -310,12 +342,12 @@
       }
     },
     {
-      "id": "lk_373563",
-      "title": "[중원대학교 지역발전연구소] 2027 괴산축제 상징물 디자인 공모전",
-      "org": "중원대학교 지역발전연구소",
+      "id": "lk_374090",
+      "title": "제7회 한국수어의 날 디자인 공모전",
+      "org": "한국농아인협회",
       "cat": "activity",
       "deadline": "2027-01-10",
-      "url": "https://linkareer.com/activity/373563",
+      "url": "https://linkareer.com/activity/374090",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -374,12 +406,12 @@
       }
     },
     {
-      "id": "lk_373888",
-      "title": "[2027 WINTER] 대학생금융투자연합동아리 UFIC 25기 모집 (~1/10)",
-      "org": "UFIC",
-      "cat": "activity",
+      "id": "lk_374234",
+      "title": "[에프앤코] [신입 채용] 올리브영 AMD",
+      "org": "에프앤코",
+      "cat": "corp",
       "deadline": "2027-01-10",
-      "url": "https://linkareer.com/activity/373888",
+      "url": "https://linkareer.com/activity/374234",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -390,12 +422,12 @@
       }
     },
     {
-      "id": "lk_373916",
-      "title": "[네이버웹툰] 퍼포먼스 마케팅 크리에이티브 (체험형 인턴)",
+      "id": "lk_374164",
+      "title": "[네이버웹툰] Marketing Content Design (체험형 인턴)",
       "org": "네이버웹툰",
       "cat": "corp",
       "deadline": "2027-01-10",
-      "url": "https://linkareer.com/activity/373916",
+      "url": "https://linkareer.com/activity/374164",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -422,60 +454,12 @@
       }
     },
     {
-      "id": "lk_373840",
-      "title": "(인턴) 미디어사업 인턴",
-      "org": "RXC",
-      "cat": "media",
+      "id": "lk_374137",
+      "title": "[카카오뱅크] 청소년 서비스 기획 어시스턴트 (체험형 인턴)",
+      "org": "카카오뱅크",
+      "cat": "corp",
       "deadline": "2027-01-11",
-      "url": "https://linkareer.com/activity/373840",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373522",
-      "title": "2027년 서귀포시 스타트업베이 입주기업 9기 추가 모집(~1/13)",
-      "org": "재단법인 넥스트챌린지",
-      "cat": "activity",
-      "deadline": "2027-01-13",
-      "url": "https://linkareer.com/activity/373522",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373876",
-      "title": "[밸류파인더 X 한국투자신탁운용] 제1회 ACE ETF 대학생 리서치 챌린지 대회",
-      "org": "밸류파인더",
-      "cat": "activity",
-      "deadline": "2027-01-14",
-      "url": "https://linkareer.com/activity/373876",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373621",
-      "title": "제 1회 밸류파인더 X 한국투자신탁운용 ACE ETF 대학생 리서치 챌린지 대회: ACE를 찾아라! ACE ETF에서 발견하는 새로운 투자 기회",
-      "org": "독립리서치 밸류파인더",
-      "cat": "activity",
-      "deadline": "2027-01-14",
-      "url": "https://linkareer.com/activity/373621",
+      "url": "https://linkareer.com/activity/374137",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -550,6 +534,22 @@
       }
     },
     {
+      "id": "lk_374259",
+      "title": "[매드업] 퍼포먼스 마케터(AE) - 전환형 인턴 채용",
+      "org": "주식회사 매드업",
+      "cat": "corp",
+      "deadline": "2027-01-15",
+      "url": "https://linkareer.com/activity/374259",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "ea1b77eb9162",
       "title": "네덜란드인 박연 조선 도착 400주년 기념 로고 디자인 공모전",
       "org": "주네덜란드 대한민국 대사관",
@@ -587,6 +587,22 @@
       }
     },
     {
+      "id": "lk_374104",
+      "title": "다온 : DAON 봉사동아리 신입 부원 모집",
+      "org": "다온",
+      "cat": "activity",
+      "deadline": "2027-01-16",
+      "url": "https://linkareer.com/activity/374104",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
       "id": "lk_373965",
       "title": "NEXT STEP : 취업 동아리 신입 부원 모집",
       "org": "NEXT STEP",
@@ -603,12 +619,76 @@
       }
     },
     {
-      "id": "lk_373875",
-      "title": "[쇼봄] 비보이를 사랑한 발레리나 FOREVER 영화 OST 가수·아이돌·밴드 공개 오디션",
-      "org": "쇼봄",
+      "id": "lk_374112",
+      "title": "대구국제개발협력센터 2026 대구·경북 SDGs 영상공모전",
+      "org": "대국국제개발협력센터",
       "cat": "media",
+      "deadline": "2027-01-17",
+      "url": "https://linkareer.com/activity/374112",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374083",
+      "title": "[갤러리티] 2027 상반기 전시작가 공모",
+      "org": "갤러리티",
+      "cat": "activity",
+      "deadline": "2027-01-17",
+      "url": "https://linkareer.com/activity/374083",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374193",
+      "title": "[네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+      "org": "네이버랩스",
+      "cat": "corp",
+      "deadline": "2027-01-17",
+      "url": "https://linkareer.com/activity/374193",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374161",
+      "title": "[네이버웹툰] 소셜 콘텐츠 기획 및 제작 (체험형 인턴)",
+      "org": "네이버웹툰",
+      "cat": "media",
+      "deadline": "2027-01-17",
+      "url": "https://linkareer.com/activity/374161",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374026",
+      "title": "[서울프리워킹투어] 2027년 신규 팀원 모집!",
+      "org": "서울프리워킹투어",
+      "cat": "activity",
       "deadline": "2027-01-18",
-      "url": "https://linkareer.com/activity/373875",
+      "url": "https://linkareer.com/activity/374026",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -667,12 +747,12 @@
       }
     },
     {
-      "id": "lk_373868",
-      "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
-      "org": "감성사운드",
-      "cat": "ai",
+      "id": "lk_374091",
+      "title": "홈앤쇼핑 2027년 중소기업 상품 오픈소싱",
+      "org": "홈앤쇼핑",
+      "cat": "activity",
       "deadline": "2027-01-24",
-      "url": "https://linkareer.com/activity/373868",
+      "url": "https://linkareer.com/activity/374091",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -683,12 +763,12 @@
       }
     },
     {
-      "id": "lk_373580",
-      "title": "[감성사운드] AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
-      "org": "감성사운드",
-      "cat": "ai",
+      "id": "lk_374072",
+      "title": "별거 아닌 경험 공모전 (총상금 30만원, 50자부터 응모)",
+      "org": "취뽀",
+      "cat": "activity",
       "deadline": "2027-01-24",
-      "url": "https://linkareer.com/activity/373580",
+      "url": "https://linkareer.com/activity/374072",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -699,12 +779,1399 @@
       }
     },
     {
-      "id": "lk_373897",
-      "title": "2027 코스노리 AI 영상 공모전",
-      "org": "코스노리",
-      "cat": "ai",
+      "id": "988b3dc05c19",
+      "title": "주식회사 오셔나즈 LNG 화물창 특수보온 시공 생산직 채용",
+      "org": "주식회사 오셔나즈",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55784227&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=4941ee8a-3651-480d-98f5-264c5a9181df",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8929d4b0dad9",
+      "title": "조선 의장 설계 신입 사원 채용 / 부산 센텀 지사",
+      "org": "한국설계기술주식회사",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555293&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=4941ee8a-3651-480d-98f5-264c5a9181df",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d975f5550914",
+      "title": "육상플랜트 해양플렌트 전장설계 상세설계 모집",
+      "org": "주식회사 인프라",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55535358&location=ts&searchword=%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=4941ee8a-3651-480d-98f5-264c5a9181df",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "039492750c48",
+      "title": "[한화오션에코텍] 2027년 신입/경력사원 채용",
+      "org": "한화오션에코텍(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55896640&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8a99330ca884",
+      "title": "[거제한화오션 내] 안전아카데미교육센터 디자인/영상 팀원 채용",
+      "org": "더플래닛세이프티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55941337&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "9b3654d9cd8d",
+      "title": "[거제한화오션 내] 안전아카데미교육센터 교육과정개발팀원 채용",
+      "org": "더플래닛세이프티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55941305&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "de4ae7cd13ce",
+      "title": "[거제 한화오션 내] 안전아카데미 교육센터 분야별 채용",
+      "org": "더플래닛세이프티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55884464&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8573fbbbe95e",
+      "title": "(거제 한화오션) 보안직 채용 (한화에스테이트서비스 소속)",
+      "org": "(주)한화에스테이트서비스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902910&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "77f17ba87141",
+      "title": "[한화오션/거제/연3400수준] 구조통합설계/사무직 채용",
+      "org": "(주)한성엠에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55747611&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "065fb2005f31",
+      "title": "[중구/대기업/중식제공] 한화오션(주) HR업무지원 채용",
+      "org": "(주)밸류에이치알",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55952926&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "399f8ff3d1c0",
+      "title": "[한화오션/을지로/연3400수준]  특수선/HR 업무 지원 채용",
+      "org": "(주)한성엠에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55806476&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "87ffe703572f",
+      "title": "현장 관리자&유지보수 정규직 채용 - 한화오션 거제현장",
+      "org": "(주)세한이엔씨",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915480&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "890239edd5d9",
+      "title": "[경영지원] 외국인 근로자 정착 지원(계약직) 채용",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55687230&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3edfbd50f081",
+      "title": "[인재풀등록] AX사업부 경력사원 채용(Data Engineering)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689240&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "261be5ae2817",
+      "title": "[인재풀등록] AX사업부 경력사원 채용(AX 전략 기획)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689212&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "936ac12c7998",
+      "title": "[인재풀등록] NES사업부 경력사원 채용(Commissioning(시운전))",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55688240&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "e2e409ba1f58",
+      "title": "Energy Plant Unit 경력사원 채용(HSE)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705275&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "38aa77d3d151",
+      "title": "[인재풀등록] AX사업부 경력사원 채용(생산운영지능화)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689340&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d8eb87e58183",
+      "title": "[경영지원] 노사관리/운영 경력사원 채용",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55233300&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "70593e456920",
+      "title": "[인재풀등록] AX사업부 경력사원 채용(생산자동화(장비, 설비))",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689171&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "57763f38f571",
+      "title": "Energy Plant Unit 경력사원 채용(Project Controls)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705176&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "058ba7bf5a86",
+      "title": "[인재풀등록] AX사업부 경력사원 채용(경영관리지능화)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55689395&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "3410dcbd8d10",
+      "title": "Energy Plant Unit 경력사원 채용(Engineering Information)",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55702917&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "467c430a7728",
+      "title": "[인재풀 등록] 상선사업부 경력사원 채용(인사(HR))",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55915379&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4f8281a7ed3d",
+      "title": "[경영지원] 회계결산 경력사원 채용",
+      "org": "한화오션(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55489793&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5b8f271b5092",
+      "title": "[한화H&R] 한화오션(거제미화) 행정사원 구인",
+      "org": "한화호텔앤드리조트(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783825&location=ts&searchword=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=c7ca0209-2ba0-469b-ad89-21671d2ce2ad",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b0e8d8d23f02",
+      "title": "[삼성중공업/거제] 사무행정&팀비서 채용",
+      "org": "(주)커리어텍",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55918423&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "ceab5ba18792",
+      "title": "[삼성중공업 거제/기숙사] 인도네시아 통번역 채용",
+      "org": "(주)커리어텍",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55943510&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1e24cc8e16e9",
+      "title": "[제이엠지텍] 품질검사(조선/해양) 경력사원 채용(삼성중공업)",
+      "org": "(주)제이엠지텍",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55858232&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "eab048fe7ee0",
+      "title": "(주)준아기업 삼성중공업 사내협력사 공정관리 담당자 채용",
+      "org": "(주)준아기업",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55703711&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "70f4d78fc69f",
+      "title": "[부산] Marine Sales Engineer( 조선기술영업-신입가능)",
+      "org": "존슨콘트롤즈인터내셔널코리아(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55923832&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7afd27e71137",
+      "title": "삼성중공업 공무팀 유틸리티 지원 정직원 모집",
+      "org": "희망기업",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55952774&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "83790c18f523",
+      "title": "삼성중공업 內  현장 공정/품질관리 사무직 모집",
+      "org": "(주)천우테크 삼성사업장",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55892972&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a699225abeb5",
+      "title": "[Hi-MEGALINE] 선박 운항 및 프로젝트 관리, 화물감독",
+      "org": "(주)에이치엠티메가라인",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55888419&location=ts&searchword=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85+%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1cd92093-de61-4c2a-9e9b-f9bce5a3077b",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "20d2cc5bee38",
+      "title": "사세확장 조선기자재 Package sys. 개발/설계/전장/ 인재초빙",
+      "org": "엠엔에스아이(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55434888&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=022a1e05-1e90-4756-ae55-e509c851aaa9",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a4d08ed10367",
+      "title": "조선 의장 설계 경력 사원 모집 (부산 센텀 지사)",
+      "org": "한국설계기술주식회사",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555181&location=ts&searchword=%EC%84%A0%EB%B0%95+%EC%9D%B8%ED%84%B4%EC%8B%AD&searchType=search&paid_fl=n&search_uuid=022a1e05-1e90-4756-ae55-e509c851aaa9",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8e3e2dbfcc1c",
+      "title": "두산에너빌리티(주) 건설/서비스 현장 안전관리자 채용 (EHS)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55691671&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4b90ee4db8a9",
+      "title": "[두산에너빌리티] 가동원전 보수/정비 사업관리 모집(계약직)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55905679&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "cc7e9285e6d2",
+      "title": "두산에너빌리티RMS(Remote Monitoring System) 엔지니어 계약직",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807649&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4497ed95fb9e",
+      "title": "두산에너빌리티가스/스팀터빈 제어 시운전 분야 계약직 채용",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55658064&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "262c6fc711b7",
+      "title": "두산에너빌리티DCS SW/System Engineering 계약직",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817757&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b11dc32d8dc5",
+      "title": "[두산에너빌리티] 국책과제 수행 인원 모집(계약직)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718437&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c07561672a06",
+      "title": "두산에너빌리티발전기 권선 설계분야 계약직 채용 1명",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55545569&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "1ee9ea398e17",
+      "title": "정보보안 경력직 채용",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667681&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "349a155fbd8d",
+      "title": "사업관리 직무 경력직 채용(국내사업관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668302&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6959c4a8f8b4",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(방산사업부생산관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209350&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0ced32e65ae4",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(전기/제어)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209619&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "8780c42b2979",
+      "title": "전략 직무 경력직 채용(전략기획)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668220&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "86d12bc0d539",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(TM 생산기술)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209559&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b7efa7fab57f",
+      "title": "사업관리 직무 경력직 채용(북미 가스터빈 사업관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668457&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "d98060763782",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(가스터빈 생산관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209499&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "a075df132148",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(원자력 생산기술)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209299&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "17a5aa870d1c",
+      "title": "비파괴검사 계약직 채용",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55667478&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "85315d1c6b21",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(외주관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209249&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "18366a10e799",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(스팀터빈/발전기)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209431&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "c84ec393d6ee",
+      "title": "사업관리 직무 경력직 채용(해외사업관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_global",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668387&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "eb22423a6c79",
+      "title": "사업관리 직무 경력직 채용(가스터빈 LTS 사업관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668493&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "79ce554c568f",
+      "title": "생산기술/관리 및 시운전 직무 경력직 채용(GT고온부품생산관리)",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55209396&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b5c94492ecfd",
+      "title": "[두산에너빌리티] 기장원자력연구로 현장 설치 분야 모집-계약직",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55937292&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "808e22ccc9e8",
+      "title": "전략 직무 경력직 채용(AI(IT))",
+      "org": "두산에너빌리티(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668274&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2537d1f436c5",
+      "title": "[창원/대기업/통근버스]두산에너빌리티경영지원 및 서무 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746445&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "daac1778c555",
+      "title": "[두산큐벡스]두산에너빌리티기숙사 프론트 모집",
+      "org": "두산큐벡스(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786084&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "19d00ccce956",
+      "title": "[대기업/창원/복지우수]두산에너빌리티사업관리보조 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795061&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "7352bf14b6f6",
+      "title": "[대기업/분당/교통비/중식제공]두산에너빌리티사업관리보조",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758137&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "4591a18b5c57",
+      "title": "[창원/대기업/통근버스]두산에너빌리티사업관리보조 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796037&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "2d1b3bba1486",
+      "title": "[창원/소속전환/복지최상] 대기업두산에너빌리티임원비서 채용",
+      "org": "잡코리아파트너스 유한회사",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55816187&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "064f41763832",
+      "title": "[대기업/분당/복지우수]두산에너빌리티CAD(설계보조) 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55758006&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "97f3baa0e4db",
+      "title": "두산에너빌리티사업관리보조 모집 (창원)",
+      "org": "(주)헬로서치",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55787406&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "25a1bb4445b5",
+      "title": "두산에너빌리티한동평대 EPC 공무 분야 계약직 채용",
+      "org": "두산중공업(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55822051&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "85c8c073e456",
+      "title": "두산에너빌리티한동평대 EPC 토목 분야 계약직 채용",
+      "org": "두산중공업(주)",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55822210&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "5c868a44bd42",
+      "title": "[대기업/분당/복지우수]두산에너빌리티캐드원(설계보조) 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55753894&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "6b9e2c0e69f8",
+      "title": "[창원]두산에너빌리티사무 신입/경력 채용 (3천초반)",
+      "org": "(주)헬로서치",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752770&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "0cdbad4331f7",
+      "title": "[대기업/분당/신입가능]두산에너빌리티서무 인재 채용",
+      "org": "(주)사람인에이치에스",
+      "cat": "ship_recruit",
+      "deadline": "2027-01-28",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786395&location=ts&searchword=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0&searchType=search&paid_fl=n&search_uuid=d525b555-5c00-4120-9031-f496d7738050",
+      "src": "사람인",
+      "desc": "",
+      "tags": [
+        "채용",
+        "인턴"
+      ],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374248",
+      "title": "[디지털로그] SNS 콘텐츠 마케팅 인턴 모집 (6개월 / 채용 시 마감)",
+      "org": "디지털로그테크놀로지스",
+      "cat": "media",
       "deadline": "2027-01-29",
-      "url": "https://linkareer.com/activity/373897",
+      "url": "https://linkareer.com/activity/374248",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -779,12 +2246,44 @@
       }
     },
     {
-      "id": "lk_373526",
-      "title": "[SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
-      "org": "SBS A&T",
+      "id": "lk_374151",
+      "title": "[세계책나라축제위원회] 2027 나미 루키즈 대학생(대학원생) 일러스트레이션 공모전",
+      "org": "세계책나라축제위원회",
+      "cat": "activity",
+      "deadline": "2027-02-12",
+      "url": "https://linkareer.com/activity/374151",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374133",
+      "title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈 공모전",
+      "org": "남이섬교육문화그룹",
+      "cat": "activity",
+      "deadline": "2027-02-12",
+      "url": "https://linkareer.com/activity/374133",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374208",
+      "title": "후지필름 코리아 - Photo Dummy Book Award 2027",
+      "org": "후지필름코리아",
       "cat": "activity",
       "deadline": "2027-02-14",
-      "url": "https://linkareer.com/activity/373526",
+      "url": "https://linkareer.com/activity/374208",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -819,22 +2318,6 @@
       "cat": "global",
       "deadline": "2027-02-22",
       "url": "https://linkareer.com/activity/373919",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373677",
-      "title": "[BNW ARTS] 제1회 GSC 글로벌영어말하기대회 대학·일반부 참가자 모집 (개인·듀오)",
-      "org": "곰과늑대공연기획컴퍼니",
-      "cat": "global",
-      "deadline": "2027-02-22",
-      "url": "https://linkareer.com/activity/373677",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -895,12 +2378,12 @@
       }
     },
     {
-      "id": "lk_373903",
-      "title": "우분투하우스 AI영상 공모전",
-      "org": "주식회사 우분투하우스",
-      "cat": "ai",
-      "deadline": "2027-03-10",
-      "url": "https://linkareer.com/activity/373903",
+      "id": "lk_374084",
+      "title": "제3회 AYMS-NYAG 국제음악콩쿠르",
+      "org": "AYMS(에이뮤직소사이어티)",
+      "cat": "activity",
+      "deadline": "2027-03-09",
+      "url": "https://linkareer.com/activity/374084",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -994,12 +2477,12 @@
       }
     },
     {
-      "id": "lk_373889",
-      "title": "영어회화 동아리 SSG 4기 - 생활영어/리스닝/회화의 완성!",
-      "org": "영어회화 동아리 SSG 4기 - 생활영어/리스닝/회화의 완성!",
+      "id": "lk_374095",
+      "title": "대학생 연합 등산동아리 <이산저산> 부원 모집",
+      "org": "이산저산 등산동아리",
       "cat": "activity",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373889",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374095",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1010,44 +2493,12 @@
       }
     },
     {
-      "id": "lk_373886",
-      "title": "“마케팅, 결국 결과로 말합니다.” 마껭팀(Markkeng Team) 5기",
-      "org": "“마케팅, 결국 결과로 말합니다.” 마껭팀(Markkeng Team) 5기",
-      "cat": "activity",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373886",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373880",
-      "title": "[인천·서울·경기] 예비 사업가 모임 'Bizture(비즈처)' 1기 모집",
-      "org": "Bizture(비즈처)",
-      "cat": "activity",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373880",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_374024",
-      "title": "[마케팅] 독일 Media Relations 채용연계형 인턴사원 모집",
-      "org": "주식회사 에이피알",
+      "id": "lk_374275",
+      "title": "오피스 세일즈 담당자 (채용연계형 인턴)",
+      "org": "패스트파이브",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/374024",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374275",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1058,12 +2509,12 @@
       }
     },
     {
-      "id": "lk_374015",
-      "title": "[ANUA] 러시아/CIS 인플루언서 마케팅 단기 인턴",
-      "org": "주식회사 더파운더즈",
+      "id": "lk_374261",
+      "title": "[마케팅본부] 성분에디터 브랜드 마케팅 인턴 (채용연계형)",
+      "org": "올리브인터내셔널",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/374015",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374261",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1074,12 +2525,12 @@
       }
     },
     {
-      "id": "lk_373985",
-      "title": "[네오위즈] [DARELARK Studio] QA담당자 (인턴)",
-      "org": "네오위즈",
+      "id": "lk_374237",
+      "title": "[채널코퍼레이션] Recruiting Coordinator",
+      "org": "채널코퍼레이션",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373985",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374237",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1090,28 +2541,12 @@
       }
     },
     {
-      "id": "lk_373956",
-      "title": "[인턴 모집] 콘텐츠 마케팅 매니저를 찾습니다!",
-      "org": "트레져러",
-      "cat": "media",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373956",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373895",
-      "title": "[미국인턴/미시간·켄터키] 태양금속 미국법인 HR·SCM·물류 자재계획 인턴 채용",
-      "org": "TMC-NA Taeyang Metal North America LLC (태양금속)",
+      "id": "lk_374228",
+      "title": "[기어세컨드] 크리에이티브 마케터 (전환형 인턴)",
+      "org": "기어세컨드",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373895",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374228",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1122,12 +2557,12 @@
       }
     },
     {
-      "id": "lk_373894",
-      "title": "[마케팅] 메디큐브 이탈리아 인플루언서 마케팅(PR) 채용연계형 인턴사원 모집",
-      "org": "주식회사 에이피알",
+      "id": "lk_374203",
+      "title": "[미국] 2006년 설립된 식품 제조 및 유통회사 생산라인 운영 및 관리 모집",
+      "org": "BCD Food, Inc.",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373894",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374203",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1138,12 +2573,12 @@
       }
     },
     {
-      "id": "lk_373893",
-      "title": "[미국인턴/네바다] US Pharmatech 라스베이거스 창고·생산관리·영업지원·QC/QA·사무보조 인턴 채용",
-      "org": "US Pharmatech Inc.",
+      "id": "lk_374200",
+      "title": "[미국] 미서부 토렌스 종합 물류 서비스 기업 수출입 오퍼레이션 채용",
+      "org": "TOBICA",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373893",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374200",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1154,44 +2589,12 @@
       }
     },
     {
-      "id": "lk_373890",
-      "title": "게임 기획 인턴 모집 (영어 능통 / 3개월 파트타임)",
-      "org": "주식회사 투식스미디어",
-      "cat": "media",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373890",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373887",
-      "title": "숏폼 영상 편집 인턴 모집 (영어 능통 / 3개월 파트타임)",
-      "org": "주식회사 투식스미디어",
-      "cat": "media",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373887",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373857",
-      "title": "[이즈앤트리] 인플루언서 마케터(인턴) 채용(국내팀/일본팀)_ 주 35시간 재택근무",
-      "org": "주식회사 이즈앤트리",
+      "id": "lk_374192",
+      "title": "[미국] 전기차 충전 인프라 전문기업(롯데이노베이트 자회사) IT프로그래머 모집",
+      "org": "EVSIS America",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373857",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374192",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1202,12 +2605,12 @@
       }
     },
     {
-      "id": "lk_373842",
-      "title": "[미국인턴/라스베가스] US Pharmatech 각 부문 채용",
-      "org": "US Pharmatech Inc.",
+      "id": "lk_374158",
+      "title": "퍼포먼스 마케터 (인턴)",
+      "org": "팀스파르타",
       "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373842",
+      "deadline": "2027-03-29",
+      "url": "https://linkareer.com/activity/374158",
       "src": "링커리어",
       "desc": "",
       "tags": [],
@@ -1218,62 +2621,62 @@
       }
     },
     {
-      "id": "lk_373837",
-      "title": "[업스테이지] Strategy & Operation Internship (정규직 전환형)",
-      "org": "업스테이지",
-      "cat": "ship_recruit",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373837",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373823",
-      "title": "[씨드앤] R&D 인턴 (채용 전환형)",
-      "org": "씨드앤",
-      "cat": "corp",
-      "deadline": "2027-03-28",
-      "url": "https://linkareer.com/activity/373823",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "lk_373902",
-      "title": "Prisma Art Prize – 21st Edition (Year 6)",
-      "org": "Il Varco srl (IL VARCO)",
-      "cat": "activity",
-      "deadline": "2027-04-02",
-      "url": "https://linkareer.com/activity/373902",
-      "src": "링커리어",
-      "desc": "",
-      "tags": [],
-      "eligibility": {
-        "grade": "",
-        "gpa": "",
-        "note": ""
-      }
-    },
-    {
-      "id": "0729f4da330b",
+      "id": "lk_374088",
       "title": "2027 아원아트 전국음악콩쿠르",
       "org": "아원아트컴퍼니",
-      "cat": "scholar",
+      "cat": "activity",
       "deadline": "2027-06-26",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240029",
+      "url": "https://linkareer.com/activity/374088",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374087",
+      "title": "2027 전국 영어말하기대회 (WEC English Speech Contest)",
+      "org": "세계언어교육사",
+      "cat": "activity",
+      "deadline": "2027-08-28",
+      "url": "https://linkareer.com/activity/374087",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "lk_374085",
+      "title": "2027 WEC 영어말하기대회 대전",
+      "org": "세계언어교육사",
+      "cat": "activity",
+      "deadline": "2027-11-06",
+      "url": "https://linkareer.com/activity/374085",
+      "src": "링커리어",
+      "desc": "",
+      "tags": [],
+      "eligibility": {
+        "grade": "",
+        "gpa": "",
+        "note": ""
+      }
+    },
+    {
+      "id": "b77261acea56",
+      "title": "2027 아티움 음악콩쿠르(ONLINE)",
+      "org": "아티움프로덕션",
+      "cat": "scholar",
+      "deadline": "2027-12-05",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612280033",
       "src": "공모전코리아",
-      "desc": "유치원\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t",
+      "desc": "누구나\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t",
       "tags": [
         "장학금",
         "공모전코리아"
